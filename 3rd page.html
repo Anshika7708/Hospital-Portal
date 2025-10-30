@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Homepage</title>
+  <link rel="stylesheet" type="text/css" href="3rd page.css">
+  <script src="3rd page.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            background-color: #007BFF;
+            color: #fff;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .header img {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .nav {
+            background-color: #f3f3f3;
+            width: 250px;
+            height: 100%;
+            position: fixed;
+        }
+
+        .nav a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .content {
+            margin-left: 270px;
+            padding: 20px;
+        }
+
+        .button {
+            background-color: #007BFF;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        .search-bar {
+            width: 100%;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div>
+            <img src="https://mymodernmet.com/wp/wp-content/uploads/2019/09/100k-ai-faces-6.jpg" alt="Profile Image">
+            <span>Rohan</span>
+        </div>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Settings</a>
+        </div>
+    </div>
+
+    <div class="nav">
+        <a href="#">Report History</a>
+        <a href="4th page.html">Progress</a>
+        <a href="#">Medical Reports</a>
+        <a href="#">Test Reports</a>
+        <a href="#">Verification</a>
+        <a href="#">Profile QR</a>
+    </div>
+
+   <!-- Your existing code -->
+<div class="content">
+    <input type="text" class="search-bar" placeholder="Problem"><br><br>
+   <input type="text" class="search-bar" placeholder="Search..."><br><br>
+    <button class="button" id="medicines-button">Medicines</button>
+    <!-- Dropdown container -->
+    <div class="dropdown-content" id="medicines-dropdown">
+        <div class="medicine-item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmuw4QzTB8TY9__2DgREKvH15_6dSFKSB4Zg&usqp=CAU" alt="Medicine Image">
+            <a href="#">Paracetamol</a>
+            <input type="text" class="medicine-textbox" placeholder="Enter dosage">
+            <div class="small-photos">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/05/40/81/95/360_F_540819531_UKR6ajZboNRoSrW1BjnXgSO7mej1absV.jpg" alt="Small Image 1">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/01/62/65/83/240_F_162658370_qg1haETXZIS4bGgnqojEogf9vCW6nY1U.jpg" alt="Small Image 2">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as2.ftcdn.net/v2/jpg/00/67/24/59/1000_F_67245954_ejVa8C414CwJ9X0UadIFu1QEUjeLuFnO.jpg" alt="Small Image 3">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as1.ftcdn.net/v2/jpg/01/75/04/86/1000_F_175048645_6PB8Ac3yYR6ZtbrDCf49PSy359oX9j45.jpg" alt="Small Image 4">
+            <a href="#">Azithromycin</a>
+            <input type="text" class="medicine-textbox" placeholder="Enter dosage">
+            <div class="small-photos">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/05/40/81/95/360_F_540819531_UKR6ajZboNRoSrW1BjnXgSO7mej1absV.jpg" alt="Small Image 1">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/01/62/65/83/240_F_162658370_qg1haETXZIS4bGgnqojEogf9vCW6nY1U.jpg" alt="Small Image 2">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as2.ftcdn.net/v2/jpg/00/67/24/59/1000_F_67245954_ejVa8C414CwJ9X0UadIFu1QEUjeLuFnO.jpg" alt="Small Image 3">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as1.ftcdn.net/v2/jpg/01/75/04/86/1000_F_175048645_6PB8Ac3yYR6ZtbrDCf49PSy359oX9j45.jpg" alt="Small Image 4">
+            <a href="#">Crocin</a>
+            <input type="text" class="medicine-textbox" placeholder="Enter dosage">
+            <div class="small-photos">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/05/40/81/95/360_F_540819531_UKR6ajZboNRoSrW1BjnXgSO7mej1absV.jpg" alt="Small Image 1">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/01/62/65/83/240_F_162658370_qg1haETXZIS4bGgnqojEogf9vCW6nY1U.jpg" alt="Small Image 2">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as2.ftcdn.net/v2/jpg/00/67/24/59/1000_F_67245954_ejVa8C414CwJ9X0UadIFu1QEUjeLuFnO.jpg" alt="Small Image 3">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as1.ftcdn.net/v2/jpg/01/75/04/86/1000_F_175048645_6PB8Ac3yYR6ZtbrDCf49PSy359oX9j45.jpg" alt="Small Image 4">
+            <a href="#">Nemosulide</a>
+            <input type="text" class="medicine-textbox" placeholder="Enter dosage">
+            <div class="small-photos">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/05/40/81/95/360_F_540819531_UKR6ajZboNRoSrW1BjnXgSO7mej1absV.jpg" alt="Small Image 1">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/01/62/65/83/240_F_162658370_qg1haETXZIS4bGgnqojEogf9vCW6nY1U.jpg" alt="Small Image 2">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as2.ftcdn.net/v2/jpg/00/67/24/59/1000_F_67245954_ejVa8C414CwJ9X0UadIFu1QEUjeLuFnO.jpg" alt="Small Image 3">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as1.ftcdn.net/v2/jpg/01/75/04/86/1000_F_175048645_6PB8Ac3yYR6ZtbrDCf49PSy359oX9j45.jpg" alt="Small Image 4">
+            <a href="#">Others</a>
+            <input type="text" class="medicine-textbox" placeholder="Enter dosage">
+            <div class="small-photos">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/05/40/81/95/360_F_540819531_UKR6ajZboNRoSrW1BjnXgSO7mej1absV.jpg" alt="Small Image 1">
+                <input type="checkbox" class="checkbox">
+                <img src="https://t4.ftcdn.net/jpg/01/62/65/83/240_F_162658370_qg1haETXZIS4bGgnqojEogf9vCW6nY1U.jpg" alt="Small Image 2">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as2.ftcdn.net/v2/jpg/00/67/24/59/1000_F_67245954_ejVa8C414CwJ9X0UadIFu1QEUjeLuFnO.jpg" alt="Small Image 3">
+                <input type="checkbox" class="checkbox">
+                <img src="https://as1.ftcdn.net/v2/jpg/01/75/04/86/1000_F_175048645_6PB8Ac3yYR6ZtbrDCf49PSy359oX9j45.jpg" alt="Small Image 4">
+            </div>
+        </div>
+             
+              
+              
+        <!-- Repeat similar structure for other medicines -->
+    </div>
+</div>
+<!-- Your existing code -->
+
+</body>
+
+</html>

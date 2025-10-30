@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Form</title>
+    <link rel="stylesheet" type="text/css" href="registration form.css">
+</head>
+<body>
+<div class="container">  
+    <form class="contact" action="/submitData" method="post">
+        <h3>Patient Form</h3>
+        
+        <div class="col50 colleft">
+            <div class="col50 colleft">
+                <div class="wd50">
+                    <label for="patientName">Patient name</label>
+                    <input id="patientName" name="patientName" placeholder="Patient name" type="text" required autofocus>
+                </div>
+                <div class="wd50">
+                    <label for="age">Age</label>
+                    <input id="age" name="age" placeholder="Age" type="text" required>
+                </div>
+            </div>
+            <div class="col50 colright">
+                <div class="wd50">
+                    <label for="maritalStatus">Marital Status</label>
+                    <select id="maritalStatus" name="maritalStatus">
+                        <option value="True">Married</option>
+                        <option value="False">Unmarried</option>
+                    </select> 
+                </div>
+                <div class="wd50">
+                    <label for="patientHistory">Patient History</label>
+                    <input id="patientHistory" name="patientHistory" placeholder="Doctor consulted / NA" type="text" required>
+                </div>
+            </div>
+        </div>
+        <div class="col50 colright">
+            <div class="col50 colleft">
+                <div class="wd50">
+                    <label for="dob">Date of Birth</label> 
+                    <div style="height:1px;font-size:1px;">&nbsp;</div>
+                    <input id="dob" name="dob" placeholder="DD/MM/YYYY" type="text" required>
+                </div>
+            </div>
+            <div class="col50 colright">
+                <div class="wd50">
+                    <label for="previousClinicVisited">Previous Clinic visited</label>
+                    <input id="previousClinicVisited" name="previousClinicVisited" placeholder="Clinic Name / NA" type="text" required>
+                </div>
+            </div>
+            <div class="wd50">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender">
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select> 
+            </div>
+        </div>
+        <div class="wd100"><hr></div>
+        <div class="col50 colleft">
+            <div class="wd50">
+                <label for="phoneNumber">Phone number</label>
+                <input id="phoneNumber" name="phoneNumber" placeholder="+91XXXXXXXXXX" type="tel" required>
+            </div>
+            <div class="wd100">
+                <label for="email">Email id</label>
+                <input id="email" name="email" placeholder="xyz@gmail.com" type="email" required>
+            </div>
+        </div>
+
+        <div class="col50 colright">
+            <div class="wd100">
+                <label for="address">Address</label>
+                <input id="address" name="address" placeholder="House No. Colony, City" type="text" required>
+            </div>
+            <div class="wd100">
+                <label for="emergencyContact">Emergency Contact Number</label>
+                <input id="emergencyContact" name="emergencyContact" placeholder="+91XXXXXXXXXX" type="tel" required>
+            </div>
+        </div>
+        <div class="wd100"><hr></div>
+        <div class="wd100">
+            <h3>Medical Information</h3>
+        </div>    
+        <div class="wd100"><hr></div>
+        <div class="wd100">
+            <label for="medicalHistory">Medical History</label>
+            <textarea id="medicalHistory" name="medicalHistory" placeholder="Mention any chronic disease diagnosed earlier" required></textarea>
+        </div>
+        <div class="wd100">
+            <label for="continuingMedication">Continuing medication</label>
+            <textarea id="continuingMedication" name="continuingMedication" placeholder="Prescription medication taken regularly" required></textarea>
+        </div>
+        <div class="wd100">
+            <label for="allergies">Allergies</label>
+            <textarea id="allergies" name="allergies" placeholder="Mention allergies if any" required></textarea>
+        </div>
+        <div class="wd100">
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" placeholder="Mention any things which needs to be known by doctors" required></textarea>
+        </div>
+        <div class="wd100">
+            <button type="submit" id="submitButton">Submit</button>
+        </div>
+    </form>
+</div>
+<script src="register.js"></script>
+</body>
+</html>

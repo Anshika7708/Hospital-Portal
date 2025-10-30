@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification</title>
+    <link rel="stylesheet" href="otp.css"> </head>
+<body>
+    <div class="Box">    
+    <div class="container">
+        <div>
+<h1 style="color: #033E3E; font-family: Verdana, Geneva, Tahoma, sans-serif; font-size: x-large;"> OTP VERIFICATION</h1>
+<br>
+</div>
+        <h2 style="color: #045F5F; font: bold; ">Enter OTP </h2>
+        <br>
+        <form action="#">
+            <div class="otp-container">
+                <input style="border-radius: 0px;" type="text" id="textInput" name="otp1" maxlength="1" required>
+                <input style="border-radius: 0px;" type="text" id="textInput" name="otp2" maxlength="1" required>
+                <input style="border-radius: 0px;" type="text" id="textInput" name="otp3" maxlength="1" required>
+                <input style="border-radius: 0px;" type="text" id="textInput" name="otp4" maxlength="1" required>
+            </div>
+            <br>
+            <div>
+                <a href="2nd page.html" style="text-decoration: none; background-color: #045F5F; color: white; padding: 12px 20px; border: none; border-radius: 3px; cursor: pointer; font-size: 16px; display: inline-block;">
+                    Verify
+                </a>
+                <button onclick="window.location.href='2nd page.html'" style="background-color: #045F5F; color: white; padding: 12px 20px; border: none; border-radius: 3px; cursor: pointer; font-size: 16px;">
+                    
+                </button>
+                                
+        </div>
+            <h3 class="resend">Need to Resend Code?  <a href="#" class="but">Resend OTP</a></h3>
+        </form>
+    </div>
+</div>
+    <script src="otp.js"></script>
+</body>
+</html>

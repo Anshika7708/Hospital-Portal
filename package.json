@@ -1,0 +1,20 @@
+{
+  "name": "hospital-page-2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "3rd page.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/bigquery": "^7.7.1",
+    "body": "^5.1.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "parser": "^0.1.4"
+  }
+}

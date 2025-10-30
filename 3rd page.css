@@ -1,0 +1,39 @@
+body {
+     font-family: Arial, sans-serif;
+    min-height: 100vh; /* Ensures content fills the viewport */
+    margin: 0;
+    padding: 0;
+    background-image: url('https://images.ctfassets.net/rzyyi40064na/5TNhLJKSy3od4KiXPLec87/05af9de5d37733c9c5b0a4866ad9775d/GettyImages-1141040923-3000x2000.jpg?fm=webp&fit=thumb&q=65&w=864&h=576'); /* Replace 'background-image.jpg' with your image file path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+/* Style for dropdown links */
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* Style for dropdown links on hover */
+.dropdown-content a:hover, .dropdown-content:focus{
+    background-color: #ddd;
+}
+
+/* Show the dropdown on button click */
+.button:hover + .dropdown-content, .button:hover:focus {
+    display: block;
+}
+.small-photos img {
+    width: 5%;
+    height: auto;
+  }

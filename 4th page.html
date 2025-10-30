@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="4th page.css">
+</head>
+<body>
+    <div class="top-bar">
+        <img src="https://mymodernmet.com/wp/wp-content/uploads/2019/09/100k-ai-faces-6.jpg" alt="Profile Image">
+        <span>Rohan</span>
+        <div class="navigation">
+            <a href="#report-history">Report History</a>
+            <a href="#progress">Progress</a>
+            <a href="#medical-reports">Medical Reports</a>
+            <a href="#test-reports">Test Reports</a>
+            <a href="#verification">Verification</a>
+            <a href="#QR">Profile QR</a>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <button>Search</button>
+        </div>
+    </div>
+    
+    <div class="content">
+        <div class="measurement-option">
+             <button>Pulse Rate</button>
+            <img src="https://cdn.britannica.com/25/214625-050-A37D76CC/heart-rate-monitor-illustration-heartbeat.jpg" alt="Pulse Image">
+            <canvas id="pulse-chart" width="300" height="150"></canvas>
+        </div>
+        
+        <div class="measurement-option">
+            <button>BP</button>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-xzoQFFSSfl7-V8RNIXRKSCHIQ-MyhLzK1A&usqp=CAU" alt="BP Image">
+            <canvas id="bp-chart" width="300" height="150"></canvas>
+        </div>
+        
+        <div class="measurement-option">
+            <button>Oxygen Rate</button>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcTKKoNGT6xdxykY5_W7yDTuy6Vep8mZJ2eajYO6K6_1sVTYfJ_oWMXksfp_VrnQIz40I&usqp=CAU" alt="Oxygen Image">
+            <canvas id="oxygen-chart" width="300" height="150"></canvas>
+        </div>
+        
+        <div class="measurement-option">
+            <button onclick="location.href='5th page.html'">Heart Rate</button>
+            <img src="https://www.upolife.com/site/wp-content/uploads/2020/10/Reading-the-ECG-Heart-Monitor-Lines-the-Complete-Guide-1024x366.jpg" alt="Heart Image">
+            <canvas id="heart-chart" width="300" height="150"></canvas>
+        </div>
+    </div>
+</body>
+</html>
